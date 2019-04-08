@@ -1,4 +1,4 @@
-# Supported stepper motor drivers
+# Tested stepper motor drivers
 The following list provides an overview of stepper drivers that have been tested to work with the ESP Stepper Motor Server.
 Any driver not listed here has not been tested, this does not mean that it won't work. In general every stepper driver that has a step and direction input should be working.
 
